@@ -2,7 +2,7 @@
 <html lang="cs">
 <head>
     <meta charset="UTF-8">
-    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0, maximum-scale=1.0, user-scalable=no">
     <title>BON PARI | Oficiální web</title>
     <link rel="preconnect" href="https://googleapis.com">
     <link rel="preconnect" href="https://gstatic.com" crossorigin>
@@ -38,7 +38,7 @@
             <a href="#discography">DISCOGRAPHY</a>
             <a href="#historie">HISTORIE</a>
             <a href="#kontakty">KONTAKTY</a>
-
+            
             <div class="social-ikony-mobil">
                 <a href="https://facebook.com" target="_blank" aria-label="Facebook">
                     <svg viewBox="0 0 24 24"><path d="M14 13.5h2.5l1-4H14v-2c0-1.03 0-2 2-2h1.5V2.14c-.326-.043-1.557-.14-2.857-.14C11.928 2 10 3.657 10 6.7v2.8H7v4h3V22h4v-8.5z"/></svg>
@@ -73,15 +73,14 @@
 
     <section class="hero">
         <img src="img/kapela.jpg" alt="Kapela BON PARI" class="hero-fotka" id="hero-fotka">
+        
         <div class="deska-box">
             <h1 class="deska-nazev">JDEME VPŘED</h1>
             <p class="deska-podtitul">
-                NOVÉ ALBUM NA 
-                <a href="#merch" class="podtitul-odkaz">LP</a> | 
-                <a href="#merch" class="podtitul-odkaz">CD</a> | 
-                <a href="https://spotify.com" target="_blank" class="podtitul-odkaz">STREAM</a>
+                NOVÉ ALBUM NA <a href="#merch" class="podtitul-odkaz">LP</a> | <a href="#merch" class="podtitul-odkaz">CD</a> | <a href="https://spotify.com" target="_blank" class="podtitul-odkaz">STREAM</a>
             </p>
         </div>
+
         <div class="spodni-prechod"></div>
     </section>
 
@@ -129,7 +128,6 @@
         document.querySelectorAll('a').forEach(odkaz => {
             odkaz.addEventListener('click', function(e) {
                 e.preventDefault();
-
                 const cil = this.getAttribute('href');
                 const targetBlank = this.getAttribute('target') === '_blank';
 
@@ -167,6 +165,5 @@
             });
         });
     </script>
-
 </body>
 </html>
