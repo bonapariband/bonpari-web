@@ -1,3 +1,5 @@
+@import url('https://googleapis.com');
+
 * {
     margin: 0;
     padding: 0;
@@ -383,7 +385,7 @@ html, body {
         font-size: 8.5vw;
         filter: none;
         color: #111111;
-        -webkit-text-stroke: 1.5px #db4626;
+        -webkit-text-stroke: 0;
     }
     .deska-podtitul {
         font-size: 3.3vw;
