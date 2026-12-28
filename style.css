@@ -387,17 +387,18 @@ html, body {
         height: 18px;
     }
     .deska-nazev {
-        font-size: 8.5vw;
-        filter: none;
+        font-family: 'Oswald', sans-serif;
+        font-size: 8.0vw;
         color: #111111;
-        -webkit-text-stroke: 0;
+        -webkit-text-stroke: 0.12vw rgba (219, 70, 38, 0.85);
+        filter: url(#popraskany-efekt);
     }
     .deska-podtitul {
         font-size: 3.3vw;
         margin-top: 3.5vw;
     }
     .tmavy-obsah {
-        margin-top: -130px;
+        margin-top: -220px;
     }
     .nadpis-sekce {
         font-size: 2rem;
