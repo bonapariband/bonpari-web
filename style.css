@@ -381,8 +381,9 @@ html, body {
     }
     .deska-nazev {
         font-size: 8.5vw;
-        filter: url(#popraskany-efekt);
-        -webkit-text-stroke: 1.2px rgba(219, 70, 38, 0.9);
+        filter: none;
+        color: #111111;
+        -webkit-text-stroke: 1.5px #db4626;
     }
     .deska-podtitul {
         font-size: 3.3vw;
