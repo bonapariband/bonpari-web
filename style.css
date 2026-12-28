@@ -240,7 +240,7 @@ html, body {
     opacity: 0.75;
 }
 
-/* Tmavá spodní část webu vytažená ještě o 2 cm výš přes vrchní část loga */
+/* Tmavá spodní část webu vytažená přes vrchní část loga */
 .tmavy-obsah {
     position: relative;
     z-index: 5;
@@ -397,6 +397,13 @@ html, body {
         margin-top: 3.5vw;
     }
     .tmavy-obsah {
-        margin-top: -335px;
+        margin-top: -130px;
+    }
+    .nadpis-sekce {
+        font-size: 2rem;
+        letter-spacing: 3px;
+    }
+    .ukazkovy-text {
+        font-size: 1rem;
     }
 }
