@@ -8,8 +8,7 @@
 
 html, body {
     width: 100%;
-    max-width: 100%;
-    overflow-x: hidden;
+    overflow-x: clip;
     background-color: #000000;
     color: #ffffff;
 }
@@ -219,10 +218,11 @@ html, body {
     z-index: 4;
 }
 
-/* Logo vyjede při skrolování zespodu a pak se zasekne na své pozici */
+/* Logo vyjede při skrolování zespodu a pak se zasekne na své pozici uprostřed */
 .predel-logo {
+    position: -webkit-sticky;
     position: sticky;
-    top: 12vh;
+    top: 30vh;
     width: 100%;
     text-align: center;
     padding: 30px 20px;
@@ -346,13 +346,15 @@ html, body {
         align-items: center;
         justify-content: center;
         gap: 35px;
-        transform: translateX(100%);
+        opacity: 0;
+        pointer-events: none;
         visibility: hidden;
-        transition: transform 0.35s ease, visibility 0.35s ease;
+        transition: opacity 0.3s ease, visibility 0.3s ease;
         z-index: 101;
     }
     .stredove-menu.otevrene {
-        transform: translateX(0);
+        opacity: 1;
+        pointer-events: auto;
         visibility: visible;
     }
     .stredove-menu a {
@@ -379,8 +381,8 @@ html, body {
     }
     .deska-nazev {
         font-size: 8.5vw;
-        filter: none;
-        -webkit-text-stroke: 1.5px rgba(219, 70, 38, 0.9);
+        filter: url(#popraskany-efekt);
+        -webkit-text-stroke: 1.2px rgba(219, 70, 38, 0.9);
     }
     .deska-podtitul {
         font-size: 3.3vw;
