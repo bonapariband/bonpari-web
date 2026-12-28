@@ -361,6 +361,17 @@ html, body {
 }
 
 @media (max-width: 768px) {
+    .hlavicka {
+        padding: 10px 4%;
+    }
+    .logo {
+        height: 12vw;
+        min-height: 42px;
+    }
+    .hamburger {
+        width: 28px;
+        height: 20px;
+    }
     .deska-nazev {
         font-size: 8.5vw;
         filter: none;
