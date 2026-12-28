@@ -176,23 +176,28 @@ html, body {
     font-size: 1.5vw;
     font-weight: 700;
     letter-spacing: 0.35vw;
-    color: #111111;
+    color: #111111 !important;
     margin-top: 1.8vw;
     text-shadow: 0 1px 10px rgba(255, 255, 255, 0.9);
     white-space: nowrap;
     pointer-events: auto;
 }
 
+.cerne-pismo {
+    font-family: 'Oswald', sans-serif;
+    color: #111111 !important;
+}
+
 .podtitul-odkaz {
     font-family: 'Oswald', sans-serif;
-    color: #db4626;
+    color: #db4626 !important;
     text-decoration: none;
     border-bottom: 2px solid transparent;
     transition: 0.3s;
 }
 
 .podtitul-odkaz:hover {
-    color: #111111;
+    color: #111111 !important;
     border-bottom-color: #111111;
 }
 
@@ -362,15 +367,15 @@ html, body {
 
 @media (max-width: 768px) {
     .hlavicka {
-        padding: 10px 4%;
+        padding: 8px 3%;
     }
     .logo {
-        height: 12vw;
-        min-height: 42px;
+        height: 9vw;
+        min-height: 30px;
     }
     .hamburger {
-        width: 28px;
-        height: 20px;
+        width: 26px;
+        height: 18px;
     }
     .deska-nazev {
         font-size: 8.5vw;
