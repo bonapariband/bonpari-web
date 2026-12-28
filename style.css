@@ -387,11 +387,12 @@ html, body {
         height: 18px;
     }
     .deska-nazev {
-        font-family: 'Oswald', sans-serif;
-        font-size: 8.0vw;
+        font-size: 8.5vw;
+        filter: none;
         color: #111111;
-        -webkit-text-stroke: 0.12vw rgba (219, 70, 38, 0.85);
-        filter: url(#popraskany-efekt);
+        -webkit-text-stroke: 2px #db4626;
+        paint-order: stroke fill;
+        text-shadow: 0 1px 8px rgba(255, 255, 255, 0.6);
     }
     .deska-podtitul {
         font-size: 3.3vw;
