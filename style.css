@@ -240,13 +240,18 @@ html, body {
     opacity: 0.75;
 }
 
-/* Tmavá spodní část webu */
+/* Tmavá spodní část webu vytažená ještě o 2 cm výš přes vrchní část loga */
 .tmavy-obsah {
     position: relative;
     z-index: 5;
     background-color: transparent;
-    padding: 40px 5% 150px 5%;
+    padding: 0 5% 150px 5%;
+    margin-top: -615px;
     text-align: center;
+}
+
+#koncerty {
+    padding-top: 0;
 }
 
 .sekce {
@@ -390,5 +395,8 @@ html, body {
     .deska-podtitul {
         font-size: 3.3vw;
         margin-top: 3.5vw;
+    }
+    .tmavy-obsah {
+        margin-top: -335px;
     }
 }
