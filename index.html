@@ -4,19 +4,9 @@
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
     <title>BON PARI | Oficiální web</title>
-    <link rel="stylesheet" href="style.css">
+    <link rel="stylesheet" href="style.css?v=9">
 </head>
 <body>
-
-    <!-- Neviditelný grafický filtr pro jemně popraskané / oprýskané okraje písma -->
-    <svg width="0" height="0" style="position: absolute; pointer-events: none;">
-        <defs>
-            <filter id="popraskany-efekt" x="-10%" y="-10%" width="120%" height="120%">
-                <feTurbulence type="fractalNoise" baseFrequency="0.12" numOctaves="3" result="sum" />
-                <feDisplacementMap in="SourceGraphic" in2="sum" scale="1.6" xChannelSelector="R" yChannelSelector="G" />
-            </filter>
-        </defs>
-    </svg>
 
     <header class="hlavicka">
         <div class="logo-obal">
@@ -37,34 +27,34 @@
             <a href="#kontakty">KONTAKTY</a>
             
             <div class="social-ikony-mobil">
-                <a href="https://facebook.com" target="_blank" aria-label="Facebook">
+                <a href="https://www.facebook.com/BONPARIpribram" target="_blank" rel="noopener noreferrer" aria-label="Facebook">
                     <svg viewBox="0 0 24 24"><path d="M14 13.5h2.5l1-4H14v-2c0-1.03 0-2 2-2h1.5V2.14c-.326-.043-1.557-.14-2.857-.14C11.928 2 10 3.657 10 6.7v2.8H7v4h3V22h4v-8.5z"/></svg>
                 </a>
-                <a href="https://youtube.com" target="_blank" aria-label="YouTube">
+                <a href="https://www.youtube.com/@BonPari-k1r" target="_blank" rel="noopener noreferrer" aria-label="YouTube">
                     <svg viewBox="0 0 24 24"><path d="M23.498 6.186a3.016 3.016 0 0 0-2.122-2.136C19.505 3.545 12 3.545 12 3.545s-7.505 0-9.377.505A3.017 3.017 0 0 0 .502 6.186C0 8.07 0 12 0 12s0 3.93.502 5.814a3.016 3.016 0 0 0 2.122 2.136c1.871.505 9.376.505 9.376.505s7.505 0 9.377-.505a3.015 3.015 0 0 0 2.122-2.136C24 15.93 24 12 24 12s0-3.93-.502-5.814zM9.545 15.568V8.432L15.818 12l-6.273 3.568z"/></svg>
                 </a>
-                <a href="https://spotify.com" target="_blank" aria-label="Spotify">
+                <a href="https://open.spotify.com/album/3uqY9FIybliaghe5EjIzau" target="_blank" rel="noopener noreferrer" aria-label="Spotify">
                     <svg viewBox="0 0 24 24"><path d="M12 0C5.4 0 0 5.4 0 12s5.4 12 12 12 12-5.4 12-12S18.66 0 12 0zm5.521 17.34c-.24.359-.66.48-1.021.24-2.82-1.74-6.36-2.101-10.561-1.141-.418.122-.779-.179-.899-.539-.12-.421.18-.78.54-.9 4.56-1.021 8.52-.6 11.64 1.32.42.18.479.659.301 1.02zm1.44-3.3c-.301.42-.841.6-1.262.3-3.239-1.98-8.159-2.58-11.939-1.38-.479.12-1.02-.12-1.14-.6-.12-.48.12-1.021.6-1.141C9.6 9.9 15 10.561 18.72 12.84c.361.181.54.78.241 1.2zm.12-3.36C15.24 8.4 8.82 8.16 5.16 9.301c-.6.179-1.2-.181-1.38-.721-.18-.601.18-1.2.72-1.381 4.26-1.26 11.28-1.02 15.721 1.621.539.3.719 1.02.419 1.56-.299.421-1.02.599-1.559.3z"/></svg>
                 </a>
-                <a href="mailto:info@bonpari.cz" aria-label="E-mail">
-                    <svg viewBox="0 0 24 24"><path d="M20 4H4c-1.1 0-1.99.9-1.99 2L2 18c0 1.1.9 2 2 2h16c1.1 0 2-.9 2-2V6c0-1.1-.9-2-2-2zm0 4l-8 5-8-5V6l8 5 8-5v2z"/></svg>
-                </a>
+                <a href="#kontakty" aria-label="Napsat zprávu">
+    <svg viewBox="0 0 24 24"><path d="M20 4H4c-1.1 0-1.99.9-1.99 2L2 18c0 1.1.9 2 2 2h16c1.1 0 2-.9 2-2V6c0-1.1-.9-2-2-2zm0 4l-8 5-8-5V6l8 5 8-5v2z"/></svg>
+</a>
             </div>
         </nav>
 
         <div class="social-ikony">
-            <a href="https://facebook.com" target="_blank" aria-label="Facebook">
+            <a href="https://www.facebook.com/BONPARIpribram" target="_blank" rel="noopener noreferrer" aria-label="Facebook">
                 <svg viewBox="0 0 24 24"><path d="M14 13.5h2.5l1-4H14v-2c0-1.03 0-2 2-2h1.5V2.14c-.326-.043-1.557-.14-2.857-.14C11.928 2 10 3.657 10 6.7v2.8H7v4h3V22h4v-8.5z"/></svg>
             </a>
-            <a href="https://youtube.com" target="_blank" aria-label="YouTube">
+            <a href="https://www.youtube.com/@BonPari-k1r" target="_blank" rel="noopener noreferrer" aria-label="YouTube">
                 <svg viewBox="0 0 24 24"><path d="M23.498 6.186a3.016 3.016 0 0 0-2.122-2.136C19.505 3.545 12 3.545 12 3.545s-7.505 0-9.377.505A3.017 3.017 0 0 0 .502 6.186C0 8.07 0 12 0 12s0 3.93.502 5.814a3.016 3.016 0 0 0 2.122 2.136c1.871.505 9.376.505 9.376.505s7.505 0 9.377-.505a3.015 3.015 0 0 0 2.122-2.136C24 15.93 24 12 24 12s0-3.93-.502-5.814zM9.545 15.568V8.432L15.818 12l-6.273 3.568z"/></svg>
             </a>
-            <a href="https://spotify.com" target="_blank" aria-label="Spotify">
+            <a href="https://open.spotify.com/album/3uqY9FIybliaghe5EjIzau" target="_blank" rel="noopener noreferrer" aria-label="Spotify">
                 <svg viewBox="0 0 24 24"><path d="M12 0C5.4 0 0 5.4 0 12s5.4 12 12 12 12-5.4 12-12S18.66 0 12 0zm5.521 17.34c-.24.359-.66.48-1.021.24-2.82-1.74-6.36-2.101-10.561-1.141-.418.122-.779-.179-.899-.539-.12-.421.18-.78.54-.9 4.56-1.021 8.52-.6 11.64 1.32.42.18.479.659.301 1.02zm1.44-3.3c-.301.42-.841.6-1.262.3-3.239-1.98-8.159-2.58-11.939-1.38-.479.12-1.02-.12-1.14-.6-.12-.48.12-1.021.6-1.141C9.6 9.9 15 10.561 18.72 12.84c.361.181.54.78.241 1.2zm.12-3.36C15.24 8.4 8.82 8.16 5.16 9.301c-.6.179-1.2-.181-1.38-.721-.18-.601.18-1.2.72-1.381 4.26-1.26 11.28-1.02 15.721 1.621.539.3.719 1.02.419 1.56-.299.421-1.02.599-1.559.3z"/></svg>
             </a>
-            <a href="mailto:info@bonpari.cz" aria-label="E-mail">
-                <svg viewBox="0 0 24 24"><path d="M20 4H4c-1.1 0-1.99.9-1.99 2L2 18c0 1.1.9 2 2 2h16c1.1 0 2-.9 2-2V6c0-1.1-.9-2-2-2zm0 4l-8 5-8-5V6l8 5 8-5v2z"/></svg>
-            </a>
+            <a href="#kontakty" aria-label="Napsat zprávu">
+    <svg viewBox="0 0 24 24"><path d="M20 4H4c-1.1 0-1.99.9-1.99 2L2 18c0 1.1.9 2 2 2h16c1.1 0 2-.9 2-2V6c0-1.1-.9-2-2-2zm0 4l-8 5-8-5V6l8 5 8-5v2z"/></svg>
+</a>
         </div>
     </header>
 
@@ -74,7 +64,7 @@
         <div class="deska-box">
             <h1 class="deska-nazev">JDEME VPŘED</h1>
             <p class="deska-podtitul">
-                <span class="cerne-pismo">NOVÉ ALBUM NA</span> <a href="#merch" class="podtitul-odkaz">LP</a> <span class="cerne-pismo">|</span> <a href="#merch" class="podtitul-odkaz">CD</a> <span class="cerne-pismo">|</span> <a href="https://spotify.com" target="_blank" class="podtitul-odkaz">STREAM</a>
+                <span class="cerne-pismo">NOVÉ ALBUM NA</span> <a href="#merch" class="podtitul-odkaz">LP</a> <span class="cerne-pismo">|</span> <a href="#merch" class="podtitul-odkaz">CD</a> <span class="cerne-pismo">|</span> <a href="https://open.spotify.com/album/3uqY9FIybliaghe5EjIzau" target="_blank" rel="noopener noreferrer" class="podtitul-odkaz">STREAM</a>
             </p>
         </div>
 
@@ -82,6 +72,8 @@
     </section>
 
     <section class="predel-logo">
+        <img src="img/1.pulka.svg" alt="" aria-hidden="true" class="bocni-logo bocni-logo-levo">
+        <img src="img/2.pulka.svg" alt="" aria-hidden="true" class="bocni-logo bocni-logo-pravo">
         <img src="img/logo.svg" alt="BON PARI oranžové logo" class="velke-oranzove-logo">
     </section>
 
@@ -108,7 +100,36 @@
 
         <section id="kontakty" class="sekce">
             <h2 class="nadpis-sekce">KONTAKTY</h2>
-            <p class="ukazkovy-text">Obsah sekce Kontakty připravíme v dalším kroku...</p>
+            
+            <div class="kontakt-obal">
+                <p class="kontakt-info">
+                    Booking, objednávky merche a dotazy:<br>
+                    <span class="kontakt-email-radek">
+                        <strong id="kapela-email">bonpari.pb@gmail.com</strong>
+                        <button type="button" class="tlacitko-kopirovat" id="kopirovat-btn">ZKOPÍROVAT E-MAIL</button>
+                    </span>
+                </p>
+
+                <form class="kontakt-formular" id="kontakt-form" action="https://formspree.io" method="POST">
+                    <div class="form-skupina">
+                        <label for="jmeno">JMÉNO / KAPELA / POŘADATEL</label>
+                        <input type="text" id="jmeno" name="name" placeholder="Vaše jméno" required>
+                    </div>
+
+                    <div class="form-skupina">
+                        <label for="email">VÁŠ E-MAIL</label>
+                        <input type="email" id="email" name="email" placeholder="vas@email.cz" required>
+                    </div>
+
+                    <div class="form-skupina">
+                        <label for="zprava">ZPRÁVA</label>
+                        <textarea id="zprava" name="message" rows="5" placeholder="Napište nám..." required></textarea>
+                    </div>
+
+                    <button type="submit" class="tlacitko-odeslat">ODESLAT ZPRÁVU</button>
+                    <p class="form-stav" id="form-stav"></p>
+                </form>
+            </div>
         </section>
     </main>
 
@@ -160,6 +181,55 @@
                     }
                 }, 650);
             });
+        });
+        const kopirovatBtn = document.getElementById('kopirovat-btn');
+        const kapelaEmail = document.getElementById('kapela-email').innerText;
+
+        kopirovatBtn.addEventListener('click', () => {
+            navigator.clipboard.writeText(kapelaEmail).then(() => {
+                kopirovatBtn.innerText = 'ZKOPÍROVÁNO!';
+                kopirovatBtn.classList.add('uspech');
+                setTimeout(() => {
+                    kopirovatBtn.innerText = 'ZKOPÍROVAT E-MAIL';
+                    kopirovatBtn.classList.remove('uspech');
+                }, 2500);
+            });
+        });
+
+        const kontaktForm = document.getElementById('kontakt-form');
+        const formStav = document.getElementById('form-stav');
+
+        kontaktForm.addEventListener('submit', async function(e) {
+            e.preventDefault();
+            const actionUrl = kontaktForm.getAttribute('action');
+
+            if (actionUrl.includes('TVUJ_KOD')) {
+                formStav.style.color = '#db4626';
+                formStav.innerText = 'Formulář je připravený – stačí v index.html doplnit váš kód z Formspree.io.';
+                return;
+            }
+
+            formStav.style.color = '#111111';
+            formStav.innerText = 'Odesílám zprávu...';
+
+            try {
+                const response = await fetch(actionUrl, {
+                    method: 'POST',
+                    body: new FormData(kontaktForm),
+                    headers: { 'Accept': 'application/json' }
+                });
+                if (response.ok) {
+                    formStav.style.color = '#1e7e34';
+                    formStav.innerText = 'Díky! Zpráva byla odeslána kapele BON PARI.';
+                    kontaktForm.reset();
+                } else {
+                    formStav.style.color = '#db4626';
+                    formStav.innerText = 'Něco se pokazilo. Napište nám prosím přímo na bonpari.pb@gmail.com.';
+                }
+            } catch (error) {
+                formStav.style.color = '#db4626';
+                formStav.innerText = 'Chyba připojení. Zkuste to prosím znovu nebo zkopírujte e-mail výše.';
+            }
         });
     </script>
 </body>

@@ -63,7 +63,6 @@ html, body {
     transform: translateY(-2px);
 }
 
-/* Oranžové ikonky sociálních sítí vpravo nahoře (#db4626) */
 .social-ikony {
     justify-self: end;
     align-self: start;
@@ -145,7 +144,7 @@ html, body {
     display: block;
 }
 
-/* Nápis JDEME VPŘED s decentními oranžovými popraskanými okraji */
+/* Čistý černý nápis JDEME VPŘED */
 .deska-box {
     position: absolute;
     top: 71%;
@@ -162,12 +161,10 @@ html, body {
     font-size: 6.2vw;
     font-weight: 900;
     letter-spacing: 0.5vw;
-    color: rgba(17, 17, 17, 0.85);
-    -webkit-text-stroke: 0.12vw rgba(219, 70, 38, 0.85);
-    paint-order: stroke fill;
-    filter: url(#popraskany-efekt);
+    color: rgba(17, 17, 17, 0.9);
+    -webkit-text-stroke: 0;
     transform: scaleY(1.25);
-    text-shadow: 0 2px 12px rgba(255, 255, 255, 0.4);
+    text-shadow: 0 2px 12px rgba(255, 255, 255, 0.5);
     white-space: nowrap;
     line-height: 1;
 }
@@ -220,24 +217,65 @@ html, body {
     z-index: 4;
 }
 
-/* Logo vyjede při skrolování zespodu a pak se zasekne na své pozici uprostřed */
+/* Zaseknuté logo na středu */
 .predel-logo {
     position: -webkit-sticky;
     position: sticky;
-    top: 12vh;
+    top: 0;
     width: 100%;
-    text-align: center;
-    padding: 30px 20px;
+    height: 100vh;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    padding: 30px;
     pointer-events: none;
+    overflow: hidden;
     z-index: 1;
 }
 
 .velke-oranzove-logo {
-    max-width: 650px;
-    width: 80%;
-    height: auto;
-    display: inline-block;
-    opacity: 0.25; /* Jemnější na bílém pozadí, aby nerušilo text */
+    position: relative;
+    z-index: 2;
+    width: auto;
+    height: 85vh;
+    max-width: 90vw;
+    max-height: 1000px;
+    object-fit: contain;
+    opacity: 0.28;
+}
+
+/* Boční loga jsou ve výchozím stavu skrytá (na mobilech a tabletech) */
+.bocni-logo {
+    display: none;
+}
+
+/* Zapnou se na širokých monitorech (nad 1024 px) s originálními půlkami 1.pulka.svg a 2.pulka.svg */
+@media (min-width: 1025px) {
+    .bocni-logo {
+        display: block;
+        position: absolute;
+        top: 50%;
+        width: 30vw;
+        height: auto;
+        max-height: 110vh;
+        object-fit: contain;
+        opacity: 0.25;
+        filter: blur(3px);
+        z-index: 1;
+        pointer-events: none;
+    }
+    .bocni-logo-levo {
+        left: 0;
+        transform: translate(0, -50%);
+        -webkit-mask-image: linear-gradient(to right, rgba(0,0,0,1) 0%, rgba(0,0,0,0.65) 55%, rgba(0,0,0,0) 100%);
+        mask-image: linear-gradient(to right, rgba(0,0,0,1) 0%, rgba(0,0,0,0.65) 55%, rgba(0,0,0,0) 100%);
+    }
+    .bocni-logo-pravo {
+        right: 0;
+        transform: translate(0, -50%);
+        -webkit-mask-image: linear-gradient(to left, rgba(0,0,0,1) 0%, rgba(0,0,0,0.65) 55%, rgba(0,0,0,0) 100%);
+        mask-image: linear-gradient(to left, rgba(0,0,0,1) 0%, rgba(0,0,0,0.65) 55%, rgba(0,0,0,0) 100%);
+    }
 }
 
 /* Světlá spodní část webu vytažená přes vrchní část loga */
@@ -246,7 +284,7 @@ html, body {
     z-index: 5;
     background-color: transparent;
     padding: 0 5% 150px 5%;
-    margin-top: -615px;
+    margin-top: -85vh;
     text-align: center;
 }
 
@@ -386,18 +424,25 @@ html, body {
     }
     .deska-nazev {
         font-size: 8.5vw;
-        filter: none;
         color: #111111;
-        -webkit-text-stroke: 2px #db4626;
-        paint-order: stroke fill;
+        -webkit-text-stroke: 0;
         text-shadow: 0 1px 8px rgba(255, 255, 255, 0.6);
     }
     .deska-podtitul {
         font-size: 3.3vw;
         margin-top: 3.5vw;
     }
+    .predel-logo {
+        height: 55vh;
+        padding: 15px;
+    }
+    .velke-oranzove-logo {
+        height: auto;
+        width: 72vw;
+        max-height: 45vh;
+    }
     .tmavy-obsah {
-        margin-top: -220px;
+        margin-top: -50vh;
     }
     .nadpis-sekce {
         font-size: 2rem;
@@ -405,5 +450,128 @@ html, body {
     }
     .ukazkovy-text {
         font-size: 1rem;
+    }
+} /* <--- TATO ZÁVORKA TI CHYBĚLA (uzavírá mobilní styly) */
+
+/* Sekce Kontakty a kontaktní formulář (teď už platí pro PC i mobil) */
+.kontakt-obal {
+    max-width: 580px;
+    margin: 0 auto;
+    text-align: center;
+}
+
+.kontakt-info {
+    font-size: 1.15rem;
+    line-height: 1.8;
+    margin-bottom: 35px;
+    color: #111111;
+}
+
+.kontakt-email-radek {
+    display: inline-flex;
+    flex-wrap: wrap;
+    align-items: center;
+    justify-content: center;
+    gap: 12px;
+    margin-top: 8px;
+}
+
+.kontakt-email-radek strong {
+    font-family: 'Oswald', sans-serif;
+    font-size: 1.4rem;
+    letter-spacing: 1px;
+    color: #111111;
+}
+
+.tlacitko-kopirovat {
+    background-color: #111111;
+    color: #ffffff;
+    border: none;
+    padding: 6px 14px;
+    font-family: 'Oswald', sans-serif;
+    font-size: 0.9rem;
+    letter-spacing: 1.5px;
+    border-radius: 3px;
+    transition: 0.25s;
+}
+
+.tlacitko-kopirovat:hover {
+    background-color: #db4626;
+}
+
+.tlacitko-kopirovat.uspech {
+    background-color: #1e7e34;
+}
+
+.kontakt-formular {
+    display: flex;
+    flex-direction: column;
+    gap: 18px;
+    text-align: left;
+    background-color: rgba(255, 255, 255, 0.85);
+    padding: 30px;
+    border: 2px solid #111111;
+    border-radius: 4px;
+}
+
+.form-skupina {
+    display: flex;
+    flex-direction: column;
+    gap: 6px;
+}
+
+.form-skupina label {
+    font-family: 'Oswald', sans-serif;
+    font-size: 0.95rem;
+    letter-spacing: 1.5px;
+    color: #111111;
+}
+
+.form-skupina input,
+.form-skupina textarea {
+    width: 100%;
+    padding: 12px 14px;
+    font-size: 1rem;
+    color: #111111;
+    background-color: #ffffff;
+    border: 1.5px solid #cccccc;
+    border-radius: 3px;
+    transition: 0.25s;
+}
+
+.form-skupina input:focus,
+.form-skupina textarea:focus {
+    outline: none;
+    border-color: #db4626;
+}
+
+.tlacitko-odeslat {
+    margin-top: 6px;
+    padding: 14px 24px;
+    background-color: #db4626;
+    color: #ffffff;
+    font-family: 'Oswald', sans-serif;
+    font-size: 1.2rem;
+    font-weight: 700;
+    letter-spacing: 3px;
+    border: none;
+    border-radius: 3px;
+    transition: 0.25s;
+}
+
+.tlacitko-odeslat:hover {
+    background-color: #111111;
+}
+
+.form-stav {
+    text-align: center;
+    font-size: 0.95rem;
+    font-weight: 700;
+    min-height: 20px;
+}
+
+@media (max-width: 768px) {
+    .kontakt-formular {
+        padding: 20px 16px;
     }
 }
